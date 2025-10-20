@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "ask": [
+      "Read(!/home/luyu/tmp-code/memcached-operator/**)",
+      "Edit(!/home/luyu/tmp-code/memcached-operator/**)"
+    ],
+    "allow": [
+      "Read(/home/luyu/tmp-code/memcached-operator/**)",
+      "Edit(/home/luyu/tmp-code/memcached-operator/**)"
+    ]
+  },
+  "memoryImport": {},
+  "monitoring": {}
+}

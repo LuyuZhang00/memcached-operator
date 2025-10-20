@@ -1,0 +1,6 @@
+## Append samples of your project ##
+resources:
+- cache_v1alpha1_memcached.yaml
+- cache_v1alpha1_kvcachecluster.yaml
+- cache_v1alpha1_kvcachepool.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

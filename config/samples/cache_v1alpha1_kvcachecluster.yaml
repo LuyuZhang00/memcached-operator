@@ -1,0 +1,16 @@
+apiVersion: cache.example.com/v1alpha1
+kind: KVCacheCluster
+metadata:
+  name: kvcachecluster-sample
+spec:
+  replicas: 3
+  network:
+    port: 11211
+    serviceType: ClusterIP
+  cachePolicy:
+    eviction: lru
+    ttl: 1h
+    maxMemoryUsage: 80
+  monitoring:
+    enabled: true
+    metricsPort: 9150

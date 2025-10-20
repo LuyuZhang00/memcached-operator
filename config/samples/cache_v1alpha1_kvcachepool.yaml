@@ -1,0 +1,15 @@
+apiVersion: cache.example.com/v1alpha1
+kind: KVCachePool
+metadata:
+  name: kvcachepool-sample
+spec:
+  clusterRef: kvcachecluster-sample
+  size: 1000
+  modelInfo:
+    name: llama-3
+    version: "70b"
+    type: llm
+  cacheConfig:
+    evictionPolicy: lru
+    ttl: 30m
+    maxMemoryUsage: 90
