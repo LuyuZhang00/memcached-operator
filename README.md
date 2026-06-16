@@ -9,7 +9,7 @@ The memcached-operator is a Kubernetes operator that manages Memcached instances
 ## Getting Started
 
 ### Prerequisites
-- go version v1.24.0+
+- go version v1.24.6+
 - docker version 17.03+.
 - kubectl version v1.11.3+.
 - Access to a Kubernetes v1.11.3+ cluster.
@@ -99,7 +99,7 @@ kubectl apply -f https://raw.githubusercontent.com/<org>/memcached-operator/<tag
 1. Build the chart using the optional helm plugin
 
 ```sh
-kubebuilder edit --plugins=helm/v1-alpha
+kubebuilder edit --plugins=helm/v2-alpha
 ```
 
 2. See that a chart was generated under 'dist/chart', and users
@@ -142,6 +142,8 @@ More information can be found via the [Kubebuilder Documentation](https://book.k
 
 ## License
 
+<<<<<<< HEAD
+=======
 Copyright 2025.
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -155,3 +157,4 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+>>>>>>> tmp-original-16-06-26-01-13
